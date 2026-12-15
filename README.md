@@ -48,3 +48,23 @@ python Selenium_Scripts/test_selenium01.py
 
 ## Author
 Pratheeksha
+
+
+## Pytest Automation
+
+This repository also includes Pytest practice scripts.
+
+### Topics Covered
+- Writing Pytest test cases
+- Test functions
+- Assertions
+- Running multiple test files
+
+### Execute Pytest
+
+Run all tests:
+
+```bash
+python -m pytest PYTEST/ -v
+```
+
